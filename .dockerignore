@@ -1,0 +1,11 @@
+.git
+.gitignore
+.gradle
+build/
+.idea/
+*.iml
+*.md
+.DS_Store
+.env
+.vscode/
+
